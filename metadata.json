@@ -1,0 +1,5 @@
+{
+  "name": "sleepless in seattle ☕",
+  "description": "Find late-night, work-friendly third spaces in Seattle. Discover quiet coffee shops, diners, and hotel lobbies perfect for night owls.",
+  "requestFramePermissions": ["geolocation"]
+}
